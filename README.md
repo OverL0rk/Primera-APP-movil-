@@ -1,11 +1,30 @@
-# Sample Snack app
+# 📱 Portafolio Móvil Interactivo | Eudys Ramirez
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Un portafolio profesional y dinámico construido 100% con **React Native**. Diseñado para ofrecer una experiencia de usuario fluida, elegante y con toques creativos que demuestran el dominio técnico sobre el entorno móvil.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## ✨ Características Principales
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+*   **Tema Dinámico (Dark/Light Mode):** Transición suave entre modos de visualización gestionada mediante el estado de la aplicación.
+*   **Animaciones Avanzadas (Animated API):** 
+    *   Efectos *Glassmorphism* con formas geométricas flotantes animadas mediante bucles (`loop`).
+    *   Animación 3D de giro (`interpolate`) al interactuar con la fotografía de perfil.
+    *   Secuencias y físicas de rebote (`spring`) en la carga de la tarjeta principal.
+*   **Sistema de Soundtrack Nativo:** Modal integrado con una lista de reproducción curada para programar o entrenar, conectada externamente mediante la API `Linking`.
+*   **Micro-interacciones y Haptics:** Retroalimentación táctil (`Vibration`) al interactuar con elementos clave como los datos curiosos o los Easter Eggs.
+*   **Easter Egg Interactivo (Minijuego):** Un sprite 8-bit programado con lógica de teletransporte aleatorio, evasión de superposición en áreas seguras (`safePositions`) y secuencias de retardo (`delay`).
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## 🛠️ Tecnologías y Herramientas
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+*   **Framework:** React Native / Expo
+*   **Lenguaje:** JavaScript
+*   **Hooks Utilizados:** `useState`, `useEffect`, `useRef`
+*   **APIs Nativas:** `Animated`, `Linking`, `Vibration`, `Modal`, `Dimensions`, `StatusBar`
+*   **Control de Versiones:** Git / GitHub
+
+## 🚀 Instalación y Uso
+
+Si deseas correr este proyecto en tu entorno local:
+
+1. Clona este repositorio:
+   ```bash
+   git clone [[https://github.com/OverL0rk/(https://github.com/OverL0rk/Primera-APP-movil-/edit/main).git)]
