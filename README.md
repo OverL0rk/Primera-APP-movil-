@@ -28,3 +28,5 @@ Si deseas correr este proyecto en tu entorno local:
 1. Clona este repositorio:
    ```bash
    git clone [[https://github.com/OverL0rk/(https://github.com/OverL0rk/Primera-APP-movil-/edit/main).git)]
+
+   https://snack.expo.dev/@overlork/eudys-de-jesus-ramirez-mateo-uasd?platform=ios
